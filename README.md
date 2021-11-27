@@ -173,8 +173,8 @@ This result promise an object with `meta` and `tables` regardless.
 [webpack-badge]: https://img.shields.io/badge/webpack-yes-green.svg?longCache=true
 [latest-min]: https://unpkg.com/ttfmeta@latest/min.js
 [unpkg]: https://unpkg.com/
-[travis-badge]: https://app-travis-ci.com/khensolomon/ttfmeta.svg
-[travis]: https://travis-ci.com/khensolomon/ttfmeta
+[travis-badge]: https://app.travis-ci.com/khensolomon/ttfmeta.svg?branch=master
+[travis]: https://app.travis-ci.com/khensolomon/ttfmeta
 [npm-badge]: https://img.shields.io/npm/dt/ttfmeta.svg
 [npm]: https://www.npmjs.com/package/ttfmeta
 [shield-license]: https://img.shields.io/github/license/khensolomon/ttfmeta?style=social
