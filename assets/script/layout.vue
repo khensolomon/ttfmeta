@@ -9,8 +9,8 @@
       <a target="_blank" class="badge github" href="https://github.com/khensolomon/ttfmeta/workflows/Node/badge.svg">
         <img src="https://github.com/khensolomon/ttfmeta/workflows/Node/badge.svg" alt="Github">
       </a>
-      <a href="https://travis-ci.com/khensolomon/ttfmeta" class="badge travis">
-        <img alt="Build Status" src="https://travis-ci.com/khensolomon/ttfmeta.svg">
+      <a href="https://app.travis-ci.com/khensolomon/ttfmeta" class="badge travis">
+        <img alt="Build Status" src="https://app.travis-ci.com/khensolomon/ttfmeta.svg">
       </a>
     </div>
   </div>
