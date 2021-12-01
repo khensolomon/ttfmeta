@@ -1,4 +1,4 @@
-import path from 'path';
+// import path from 'path';
 import webpack from 'webpack';
 import webpackDevServer from 'webpack-dev-server';
 import { merge } from 'webpack-merge';
@@ -20,15 +20,13 @@ const config = merge(common, {} );
 //   console.log('...',e||'done');
 // });
 
-// webpack.docs
-// webpack.docs.serve
-// webpack.docs.build
-// webpack.docs.compile
-// webpack.config.docs
+const compiler = webpack(config);
+const devServerOptions = { ...config.devServer, open: true };
+const server = new webpackDevServer(devServerOptions, compiler);
 
-const docs = new webpackDevServer(webpack(config), {
-  contentBase: path.resolve('./docs/'),
-  publicPath: '/'
-});
+const runServer = async () => {
+  console.log('Starting server...');
+  await server.start();
+};
 
-docs.listen(8080, 'localhost');
+runServer();
