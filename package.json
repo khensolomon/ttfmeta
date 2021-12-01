@@ -1,12 +1,13 @@
 {
   "name": "ttfmeta",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "Node.js module and a library that extract metadata from ttf font file or buffer.",
   "main": "index",
   "types": "index",
   "type": "module",
+  "note":"module: development, commonjs: npm package",
   "scripts": {
-    "prepublish": "npm run build",
+    "-prepublish": "npm run build",
     "build": "npm run build:web && npm run build:node",
     "build:node": "tsc",
     "build:web": "node webpack.build.js",
