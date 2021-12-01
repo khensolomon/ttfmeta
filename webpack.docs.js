@@ -7,7 +7,11 @@ export default {
   mode: 'development',
   devtool: 'inline-source-map',
   devServer: {
-    contentBase: path.resolve('./docs')
+    // contentBase: path.resolve('./docs')
+    static: {
+      directory: path.resolve('./docs/'),
+    },
+    port: 8080,
   },
   entry: {
     script: [
