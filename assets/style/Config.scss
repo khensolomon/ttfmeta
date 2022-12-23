@@ -1,13 +1,12 @@
 @charset "utf-8";
-$Font: Arial, 'Myanmar3', Helvetica, sans-serif;
-$FontSize: 100%;//11pt
+$Font: Arial, "Myanmar3", Helvetica, sans-serif;
+$FontSize: 100%; //11pt
 $Color: #3b3b3b;
-$ColorBackground:#fff;
-$ColorMain:darken($ColorBackground,2);
+$ColorBackground: #fff;
+$ColorMain: darken($ColorBackground, 2);
 // $Color: black;
 // $ColorBackground:#fff;
 // $ColorMain:darken($ColorBackground,40);
-
 
 // $Color: black;
 // $ColorBackground:#fff;
@@ -24,93 +23,109 @@ $ColorMain:darken($ColorBackground,2);
 // $ColorMain:#e6e6e6;
 // $ColorMain:#637aae;
 // $ColorMain:#d0d3d6;
-$ColorSecond:#f0f0f0;
-$WidthMaxCommon:1080px;
-$WidthMobile:500px;
-$WidthTablet:820px;
-$WidthDesktop:1880px;
+$ColorSecond: #f0f0f0;
+$WidthMaxCommon: 1080px;
+$WidthMobile: 500px;
+$WidthTablet: 820px;
+$WidthDesktop: 1880px;
 
 // $WidthPanel:320px;
 // $HeightBar:50px;
 // $HeightStatus:20px;
 
-$ColorGooglePlus:#d34836;
-$ColorTwitter:#3b5998;
-$ColorFacebook:#0084b4;
+$ColorGooglePlus: #d34836;
+$ColorTwitter: #3b5998;
+$ColorFacebook: #0084b4;
 
-$ColorRed:#c12e2e;
-$ColorDim:#C3C3C3;
-$ColorGreen:#0a5ab9;
-$ColorBlue:#052B58;
-$ColorNone:#ccc;
-$ColorGold:lighten(#FFA500,15%);
+$ColorRed: #c12e2e;
+$ColorDim: #c3c3c3;
+$ColorGreen: #0a5ab9;
+$ColorBlue: #052b58;
+$ColorNone: #ccc;
+$ColorGold: lighten(#ffa500, 15%);
 
-$ColorActive:#e2e2e2; //???
+$ColorActive: #e2e2e2; //???
 
 $media-mobile: "(max-width:641px)";
 $media-tablet: "(min-width:641px) and (max-width:961px)";
 $media-desktop: "(min-width:961px)";
 
 @mixin text-size-adjust($value: none) {
-    -webkit-text-size-adjust: $value;
-    -moz-text-size-adjust: $value;
-    -ms-text-size-adjust: $value;
+  -webkit-text-size-adjust: $value;
+  -moz-text-size-adjust: $value;
+  -ms-text-size-adjust: $value;
 }
 @mixin box-sizing($value: border-box) {
-    // -webkit-box-sizing: $value;
-    // -moz-box-sizing: $value;
-    box-sizing: $value;
+  // -webkit-box-sizing: $value;
+  // -moz-box-sizing: $value;
+  box-sizing: $value;
 }
-@mixin box-shadow($position, $color, $inset:"") {
-    -webkit-box-shadow:$position $color #{$inset};
-    -moz-box-shadow:$position $color #{$inset};
-    box-shadow:$position $color #{$inset};
+@mixin box-shadow($position, $color, $inset: "") {
+  -webkit-box-shadow: $position $color #{$inset};
+  -moz-box-shadow: $position $color #{$inset};
+  box-shadow: $position $color #{$inset};
 }
 @mixin user-select($value: none) {
-    -webkit-user-select:$value;
-    -khtml-user-select:$value;
-    -moz-user-select:$value;
-    -ms-user-select:$value;
-    user-select:$value;
+  -webkit-user-select: $value;
+  -khtml-user-select: $value;
+  -moz-user-select: $value;
+  -ms-user-select: $value;
+  user-select: $value;
 }
-@mixin text-shadow($v:'0', $h:'0', $b:'0', $color:'#FF0000') {
+@mixin text-shadow($v: "0", $h: "0", $b: "0", $color: "#FF0000") {
   text-shadow: $v $h $b $color;
-    // -webkit-user-select:$value;
-    // -khtml-user-select:$value;
-    // -moz-user-select:$value;
-    // -ms-user-select:$value;
-    // user-select:$value;
+  // -webkit-user-select:$value;
+  // -khtml-user-select:$value;
+  // -moz-user-select:$value;
+  // -ms-user-select:$value;
+  // user-select:$value;
 }
-@mixin opacity($decimal:1){
-    opacity: $decimal;
-    $percent: $decimal * 100;
-    filter:alpha(opacity=$percent);
-    -ms-filter:"alpha(opacity=#{$percent})";
-    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=#{round($percent)});
+@mixin opacity($decimal: 1) {
+  opacity: $decimal;
+  $percent: $decimal * 100;
+  filter: alpha(opacity=$percent);
+  -ms-filter: "alpha(opacity=#{$percent})";
+  filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=#{round($percent)});
 }
-@mixin scrollbar($bar:10,$border:100,$color:#bdbdbd){
-    ::-webkit-scrollbar { width:#{$bar}px;}
-    ::-webkit-scrollbar-track {
-      // -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
-      // border-radius: 0;
-      // background-color:lighten($ColorMain,10);
-      background-color: $ColorBackground;
-    }
-    ::-webkit-scrollbar-thumb { background-color:#{$color};border-top-left-radius:#{$border}px;border-top-right-radius:#{$border}px;border-bottom-right-radius:#{$border}px;border-bottom-left-radius:#{$border}px;}
-    ::-webkit-scrollbar-thumb:window-inactive {background-color:#{$color};}
+@mixin scrollbar($bar: 10, $border: 100, $color: #bdbdbd) {
+  ::-webkit-scrollbar {
+    width: #{$bar}px;
+  }
+  ::-webkit-scrollbar-track {
+    // -webkit-box-shadow: inset 0 0 6px rgba(0, 0, 0, 0.3);
+    // border-radius: 0;
+    // background-color:lighten($ColorMain,10);
+    background-color: $ColorBackground;
+  }
+  ::-webkit-scrollbar-thumb {
+    background-color: #{$color};
+    border-top-left-radius: #{$border}px;
+    border-top-right-radius: #{$border}px;
+    border-bottom-right-radius: #{$border}px;
+    border-bottom-left-radius: #{$border}px;
+  }
+  ::-webkit-scrollbar-thumb:window-inactive {
+    background-color: #{$color};
+  }
 }
 // NOTE: hi-res laptops and desktops
-@media (min-width:1281px){}
+@media (min-width: 1281px) {
+}
 // NOTE: big landscape tablets, laptops, and desktops
-@media (min-width:1025px) {}
+@media (min-width: 1025px) {
+}
 // NOTE: tablet, landscape iPad, lo-res laptops ands desktops
-@media (min-width:961px) {}
+@media (min-width: 961px) {
+}
 // NOTE: portrait tablets, portrait iPad, landscape e-readers, landscape 800x480 or 854x480 phones
-@media (min-width:641px) {}
+@media (min-width: 641px) {
+}
 // NOTE: portrait e-readers (Nook/Kindle), smaller tablets @ 600 or @ 640 wide.
-@media (min-width:481px) {}
+@media (min-width: 481px) {
+}
 // NOTE: 320px smartphones, iPhone, portrait 480x320 phones
-@media (min-width:150px) {}
+@media (min-width: 150px) {
+}
 // inherit
 // text-overflow:ellipsis;
 // @-moz-document url-prefix() {}
