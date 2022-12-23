@@ -1,21 +1,22 @@
-import path from 'path';
+import path from "path";
 
 export default {
   target: "node",
-  mode: 'development',
-  devtool: 'inline-source-map',
+  mode: "development",
+  devtool: "inline-source-map",
 
   entry: {
-    min:path.resolve('./lib/main.js')
+    min: path.resolve("./lib/main.js"),
   },
   output: {
-    path: path.resolve('./'),
-    filename:'[name].js',
-    library: 'ttfMeta',
-    libraryTarget: 'window'
+    path: path.resolve("./"),
+    filename: "[name].js",
+    library: "ttfMeta",
+    libraryTarget: "window",
+    assetModuleFilename: "[name][hash][ext][query]",
   },
   resolve: {
-    extensions: ['.js'],
+    extensions: [".js"],
   },
   plugins: [],
   module: {
@@ -25,7 +26,7 @@ export default {
         exclude: /(node_modules|bower_components)/,
         use: [
           {
-            loader: 'babel-loader',
+            loader: "babel-loader",
             options: {
               presets: [
                 // [
@@ -37,11 +38,11 @@ export default {
                 //     'corejs': 3
                 //   }
                 // ]
-              ]
-            }
-          }
-        ]
-      }
-    ]
-  }
+              ],
+            },
+          },
+        ],
+      },
+    ],
+  },
 };
