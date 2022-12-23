@@ -14,14 +14,89 @@
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
   <!-- <link rel="manifest" href="app.webmanifest"> -->
 
-  <script src="https://cdn.jsdelivr.net/npm/vue@2.6.12/dist/vue.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vue-resource@1.5.1/dist/vue-resource.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vue-router@3.5.1/dist/vue-router.min.js"></script>
-  <script src="https://unpkg.com/ttfmeta@latest/min.js"></script>
+  <!-- <script src="https://cdn.jsdelivr.net/npm/vue"></script> -->
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.2.45"></script>
+  <!-- <script src="https://cdn.jsdelivr.net/npm/vue@2.7.14"></script> -->
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/vue-router"></script> -->
+  <!-- <script src="https://cdn.jsdelivr.net/npm/vue-resource@1.5.3/dist/vue-resource.min.js"></script> -->
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/vue-router"></script> -->
+  <script src="https://cdn.jsdelivr.net/npm/vue-router@4.1.6/dist/vue-router.global.prod.js"></script>
+  <!-- <script src="https://unpkg.com/vue-router@4.1.6/dist/vue-router.global.js"></script> -->
+
+  <!-- <script src="https://unpkg.com/ttfmeta@latest/min.js"></script> -->
+  <script src="https://cdn.jsdelivr.net/npm/ttfmeta@latest/min.js"></script>
   <!-- <script src="min.js"></script> -->
 </head>
 <body>
-  <div id="app">Hello World</div>
+  <div id="app">
+    <div class="bar">
+      <div>
+        <h1>ttf<span>Meta</span> {{dataStore.metas.length}}</h1>
+      </div>
+      <div>
+        <a href="https://github.com/khensolomon/ttfmeta/discussions/new" class="link">discussions</a>
+        <a target="_blank" class="badge github" href="https://github.com/khensolomon/ttfmeta/workflows/Node/badge.svg">
+          <img src="https://github.com/khensolomon/ttfmeta/workflows/Node/badge.svg" alt="Github">
+        </a>
+        <a href="https://app.travis-ci.com/khensolomon/ttfmeta" class="badge travis">
+          <img alt="Build Status" src="https://app.travis-ci.com/khensolomon/ttfmeta.svg">
+        </a>
+      </div>
+    </div>
+
+    <div class="wrapper">
+      <div class="container">
+        <div>
+          <form method="post" action="#" enctype="multipart/form-data">
+            <div @dragover="dragover" @dragleave="dragleave" @drop="drop" @change="onChange">
+              <input type="file" name="files[]" id="file" ref="file" multiple style="display:none;" />
+              <label for="file">Choose <span>fonts</span></label> file <em>or</em> drop it here.
+            </div>
+          </form>
+        </div>
+        <div class="result">
+          <div>
+            <ul v-if="dataStore.metas.length">
+              <li v-for="file in dataStore.metas" v-bind:key="file">
+                <h2><span type="button" @click="dataStore.remove(dataStore.metas.indexOf(file))" title="Remove file" class="icon-cancel"></span>
+                  {{file.name}}</h2>
+                <p v-if="file.msg" v-html="file.msg"></p>
+                <!-- <p v-if-else v-html="formatBytes(file.size)"></p> -->
+                <p v-html="formatBytes(file.size)"></p>
+                <div v-for="(value, name) in file.meta" v-bind:key="value">
+                  <h3>{{ name }} </h3>
+                  <pre>{{ value }}</pre>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>
+        <a href="https://github.com/khensolomon/ttfmeta/network">
+          <img alt="GitHub forks" src="https://img.shields.io/github/forks/khensolomon/ttfmeta?style=social">
+        </a>
+
+        <a href="https://github.com/khensolomon/ttfmeta/stargazers">
+          <img alt="GitHub stars" src="https://img.shields.io/github/stars/khensolomon/ttfmeta?style=social">
+        </a>
+        <a href="https://github.com/khensolomon/ttfmeta/discussions/new">
+          <img alt="GitHub issues" src="https://img.shields.io/github/issues/khensolomon/ttfmeta?style=social">
+        </a>
+      </div>
+      <div>
+        <a href="https://github.com/khensolomon/ttfmeta/blob/master/LICENSE">
+          <img alt="GitHub license" src="https://img.shields.io/github/license/khensolomon/ttfmeta?style=social">
+        </a>
+      </div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
   <link rel="stylesheet" href="style.css">
 </body>
