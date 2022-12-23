@@ -1,10 +1,19 @@
 {
   "compilerOptions": {
-    "target": "es6",
-    "module": "commonjs",
-    "moduleResolution": "node",
+    "target": "ES6",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+
     "rootDir": "./lib",
     "outDir": "./",
+
+    "sourceMap": false,
+
+    "strict": true,
+    "checkJs": true,
+    "allowJs": true,
+    "watch": false,
+
     "declaration": true,
     "alwaysStrict": true,
     "noImplicitThis": true,
@@ -17,12 +26,8 @@
     "noUnusedLocals": true,
     "emitDecoratorMetadata": false,
     "experimentalDecorators": false,
-    "strict": true,
-    "esModuleInterop": false,
-    "forceConsistentCasingInFileNames": true,
-    "checkJs": true,
-    "allowJs": true,
-    "watch": false
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
   },
   "compileOnSave": false,
   "include": [
