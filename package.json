@@ -9,7 +9,7 @@
 
   "note": "module: development, commonjs: npm package",
   "scripts": {
-    "-prepublish": "npm run build",
+    "prepublish": "npm run build",
     "build": "npm run build:web && npm run build:node",
     "build:node": "tsc",
     "build:web": "node webpack.build.js",
