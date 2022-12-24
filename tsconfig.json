@@ -1,41 +1,8 @@
 {
-  "compilerOptions": {
-    "target": "ES6",
-    "module": "CommonJS",
-    "moduleResolution": "Node",
-
-    "rootDir": "./lib",
-    "outDir": "./",
-
-    "sourceMap": false,
-
-    "strict": true,
-    "checkJs": true,
-    "allowJs": true,
-    "watch": false,
-
-    "declaration": true,
-    "alwaysStrict": true,
-    "noImplicitThis": true,
-    "removeComments": true,
-    "noImplicitReturns": true,
-    "noImplicitAny": true,
-    "strictBindCallApply": true,
-    "strictFunctionTypes": true,
-    "strictNullChecks": true,
-    "noUnusedLocals": true,
-    "emitDecoratorMetadata": false,
-    "experimentalDecorators": false,
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true
-  },
-  "compileOnSave": false,
-  "include": [
-    "./lib/**/*"
-  ],
-  "exclude": [
-    "node_modules",
-    "test",
-    "dist"
-  ]
+    "extends": "./tsconfig-default.json",
+    "compilerOptions": {
+        "module": "CommonJS",
+        "outDir": "./",
+        "declarationDir": "./",
+    }
 }
