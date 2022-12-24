@@ -1,13 +1,45 @@
 {
   "name": "ttfmeta",
-  "version": "1.0.6",
+  "version": "1.0.8",
   "description": "Node.js module and a library that extract metadata from ttf font file or buffer.",
 
   "main": "index.js",
+  "module": "index.mjs",
   "types": "index.d.ts",
   "type": "module",
 
-  "note": "module: development, commonjs: npm package",
+  "docs": {
+    "type": {
+      "help": [
+        "[type] need to disabled when publishing, nor never need if nothing to import from module",
+        "but required in development",
+        "NOTE: publish to npm before git commit"
+      ]
+    }
+  },
+
+  "exports": {
+    ".": {
+      "import": {
+        "node": "./index.mjs",
+        "default": "./index.js"
+      },
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "index.js",
+    "main.d.ts",
+    "main.js",
+    "meta.d.ts",
+    "meta.js",
+    "min.js",
+    "min.js.map"
+  ],
+
   "scripts": {
     "prepublish": "npm run build",
     "build": "npm run build:web && npm run build:node",
@@ -32,16 +64,7 @@
   "bugs": {
     "url": "https://github.com/khensolomon/ttfmeta/discussions"
   },
-  "files": [
-    "index.d.ts",
-    "index.js",
-    "main.d.ts",
-    "main.js",
-    "meta.d.ts",
-    "meta.js",
-    "min.js",
-    "min.js.map"
-  ],
+
    "engines": {
     "node": ">=16.0 <19"
   },
