@@ -5,7 +5,7 @@ A [Node.js](#nodejs) module and a [library](#browser) that extracted metadata fr
 [![workflows-badge]][workflows]
 [![travis-badge]][travis]
 [![npm-badge]][npm]
-[![webpack-badge]][latest-min]
+[![webpack-badge]][latest-min-unpkg]
 ![test-mocha]
 
 ## Feature
@@ -33,10 +33,15 @@ const {ttfInfo,promise} = require('ttfmeta');
 
 ### Browser
 
-Include the file `ttfmeta@latest/min.js` in your web application. It is available on [UNPKG][unpkg].
+Include the file `ttfmeta@latest/min.js` in your web application. It is available on [UNPKG][unpkg] and [jsDelivr][jsdelivr].
+
+- [https://cdn.jsdelivr.net/npm/ttfmeta@latest/min.js][latest-min-unpkg]
+- [https://unpkg.com/ttfmeta@latest/min.js][latest-min-jsdelivr]
+
+Now let's assume that you have picked the [jsDelivr][latest-min-jsdelivr] one...
 
 ```html
-<script src="https://unpkg.com/ttfmeta@latest/min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/ttfmeta@latest/min.js"></script>
 
 <input type="file" name="files[]" multiple />
 <script>
@@ -58,6 +63,8 @@ Include the file `ttfmeta@latest/min.js` in your web application. It is availabl
 ```
 
 ## API
+
+You may assure that the *API*s are not going to change without a good reason for end user. So any exported `methods` and `classes` **name** will stays the same as the *last* updates.
 
 - [`ttfMeta.promise()`](#promise)
 - [`ttfMeta.ttfInfo()`](#ttfInfo)
@@ -171,8 +178,12 @@ This result promise an object with `meta` and `tables` regardless.
 [workflows]: https://github.com/khensolomon/ttfmeta/actions/workflows/node.yml
 [test-mocha]: https://img.shields.io/badge/test-mocha-green.svg?longCache=true
 [webpack-badge]: https://img.shields.io/badge/webpack-yes-green.svg?longCache=true
-[latest-min]: https://unpkg.com/ttfmeta@latest/min.js
+
 [unpkg]: https://unpkg.com/
+[latest-min-unpkg]: https://unpkg.com/ttfmeta@latest/min.js
+[jsdelivr]: https://www.jsdelivr.com/
+[latest-min-jsdelivr]: https://cdn.jsdelivr.net/npm/ttfmeta@latest/min.js
+
 [travis-badge]: https://app.travis-ci.com/khensolomon/ttfmeta.svg?branch=master
 [travis]: https://app.travis-ci.com/khensolomon/ttfmeta
 [npm-badge]: https://img.shields.io/npm/dt/ttfmeta.svg
