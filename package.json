@@ -44,10 +44,10 @@
     "prepublish": "npm run build",
 
     "build": "npm run build:web && npm run build:node",
-    "build:node": "tsc -p tsconfig.json",
+    "build:node": "npm run build:cjs",
     "build:web": "node webpack.build.js",
 
-    "build:cjs": "tsc -p tsconfig.json",
+    "build:cjs": "tsc -p tsconfig-cjs.json",
     "build:esm": "tsc -p tsconfig-esm.json",
 
     "docs": "npm run build:web && node webpack.docs-serve.js",

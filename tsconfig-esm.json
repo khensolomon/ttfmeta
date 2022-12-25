@@ -1,8 +1,9 @@
 {
-    "extends": "./tsconfig-default.json",
-    "compilerOptions": {
-        "target": "ESNext",
-        "module": "ESNext",
-        "outDir": "dist/change-here"
-    }
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "outDir": "./",
+    "declarationDir": "./",
+  }
 }
