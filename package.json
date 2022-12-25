@@ -42,13 +42,19 @@
 
   "scripts": {
     "prepublish": "npm run build",
+
     "build": "npm run build:web && npm run build:node",
-    "build:node": "tsc",
+    "build:node": "tsc -p tsconfig.json",
     "build:web": "node webpack.build.js",
-    "tst": "node ./test/local.js",
-    "test": "mocha ./test/index.js",
+
+    "build:cjs": "tsc -p tsconfig.json",
+    "build:esm": "tsc -p tsconfig-esm.json",
+
     "docs": "npm run build:web && node webpack.docs-serve.js",
-    "build:docs": "npm run build:web && node webpack.docs-build.js"
+    "build:docs": "npm run build:web && node webpack.docs-build.js",
+
+    "tst": "node ./test/local.js",
+    "test": "mocha ./test/index.js"
   },
   "repository": {
     "type": "git",
