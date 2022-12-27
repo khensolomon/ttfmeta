@@ -22,9 +22,9 @@ A [Node.js](#nodejs) module and a [library](#browser) that extracted metadata fr
 > Oops: `ttfmeta` export ES module from CommonJS built version.
 
 ```js
-export * from "./dist/index.js";
+export * from "./index.js";
 
-import * as e from "./dist/index.js";
+import * as e from "./index.js";
 export default e;
 ```
 
