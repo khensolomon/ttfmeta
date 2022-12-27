@@ -1,6 +1,6 @@
 {
   "name": "ttfmeta",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Node.js module and a library that extract metadata from ttf font file or buffer.",
 
   "main": "index.js",
@@ -10,6 +10,7 @@
 
   "docs": {
     "type": {
+      "runtype": "module",
       "help": [
         "[type] need to disabled when publishing, nor never need if nothing to import from module",
         "but required in development",
@@ -30,21 +31,23 @@
   },
 
   "files": [
+    "lib",
+    "test",
+    "index.js",
     "index.mjs",
     "index.d.ts",
-    "index.js",
-    "main.d.ts",
     "main.js",
-    "meta.d.ts",
     "meta.js",
+    "main.d.ts",
+    "meta.d.ts",
     "min.js",
     "min.js.map"
   ],
 
   "scripts": {
-    "prepublish": "npm run build",
+    "-prepublish": "npm run build",
+    "build": "npm run build:node && npm run build:docs",
 
-    "build": "npm run build:web && npm run build:node",
     "build:node": "npm run build:cjs",
     "build:web": "node webpack.build.js",
 
@@ -90,6 +93,7 @@
     "sass-loader": "^13.2.0",
     "typescript": "^4.9.4",
     "url-loader": "^4.1.1",
+
     "pinia": "^2.0.28",
     "vue": "^3.2.45",
     "vue-loader": "^17.0.1",
@@ -97,6 +101,7 @@
     "vue-router": "^4.1.6",
     "vue-template-compiler": "^2.7.14",
     "vue-template-loader": "^1.1.0",
+
     "vuex": "^4.1.0",
     "webpack": "^5.75.0",
     "webpack-dev-server": "^4.11.1",
