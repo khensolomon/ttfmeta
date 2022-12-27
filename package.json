@@ -8,17 +8,6 @@
   "types": "index.d.ts",
   "type": "module",
 
-  "docs": {
-    "type": {
-      "runtype": "module",
-      "help": [
-        "[type] need to disabled when publishing, nor never need if nothing to import from module",
-        "but required in development",
-        "NOTE: publish to npm before git commit"
-      ]
-    }
-  },
-
   "exports": {
     ".": {
       "import": {
@@ -60,6 +49,18 @@
     "tst": "node ./test/local.js",
     "test": "mocha ./test/index.js"
   },
+
+  "docs": {
+    "type": {
+      "runtype": "module",
+      "help": [
+        "[type] need to disabled when publishing, nor never need if nothing to import from module",
+        "but required in development",
+        "NOTE: publish to npm before git commit"
+      ]
+    }
+  },
+
   "repository": {
     "type": "git",
     "url": "git+https://github.com/khensolomon/ttfmeta.git"
