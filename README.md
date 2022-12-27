@@ -19,7 +19,16 @@ A [Node.js](#nodejs) module and a [library](#browser) that extracted metadata fr
 
 ### Node.JS
 
-`npm i ttfmeta` to install, and can be `require` or `import` from your Node.JS application. However `ttfmeta` is assuming that one day npm might force us to seperate ES and CommonJS module. Therefore, it is a good practice to start coding Node.JS application using ES6 module.
+> Oops: `ttfmeta` export ES module from CommonJS built version.
+
+```js
+export * from "./dist/index.js";
+
+import * as e from "./dist/index.js";
+export default e;
+```
+
+`npm i ttfmeta` can be `require` or `import` from your Node.JS application. However `ttfmeta` is assuming that one day npm might force us to seperate ES module and CommonJS. Therefore, it is a good practice to start coding Node.JS application using ES module.
 
 ```js
 // ES6
