@@ -1,6 +1,5 @@
-lib/
-dist/
-test/
+docs/
+assets/
 #min.js
 *.config.js
 *.build.js
