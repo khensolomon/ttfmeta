@@ -34,7 +34,7 @@
   ],
 
   "scripts": {
-    "-prepublish": "npm run build",
+    "prepublishOnly": "npm run task:prepublish",
     "build": "npm run build:node && npm run build:docs",
 
     "build:node": "npm run build:cjs",
@@ -45,6 +45,8 @@
 
     "docs": "npm run build:web && node webpack.docs-serve.js",
     "build:docs": "npm run build:web && node webpack.docs-build.js",
+
+    "task:prepublish": "node ./task.prepublish.mjs",
 
     "tst": "node ./test/local.js",
     "test": "mocha ./test/index.js"
