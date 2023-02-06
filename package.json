@@ -18,8 +18,8 @@
   "files": [
     "lib",
     "test",
-    "index.js",
     "index.mjs",
+    "index.js",
     "index.d.ts",
     "main.js",
     "meta.js",
