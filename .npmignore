@@ -1,6 +1,6 @@
 docs/
 assets/
 #min.js
-*.config.js
-*.build.js
+*.config.mjs
+*.build.mjs
 *-lock.json

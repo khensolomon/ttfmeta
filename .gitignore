@@ -1,11 +1,12 @@
 *.v[0-9]*.*
 dist/
+tmp/
 /*.js
 /*.ts
 /*.map
-!*.config.js
-!*.build.js
-!*.docs*.js
+!*.config.mjs
+!*.build.mjs
+!*.docs*.mjs
 #*-lock.json
 
 # Logs
