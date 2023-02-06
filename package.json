@@ -1,13 +1,10 @@
 {
   "name": "ttfmeta",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "description": "Node.js module and a library that extract metadata from ttf font file or buffer.",
-
-  "main": "index.js",
-  "module": "index.mjs",
-  "types": "index.d.ts",
-  "type": "module",
-
+  "main": "./index.js",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
   "exports": {
     ".": {
       "import": {
@@ -18,7 +15,6 @@
       "types": "./index.d.ts"
     }
   },
-
   "files": [
     "lib",
     "test",
@@ -32,26 +28,19 @@
     "min.js",
     "min.js.map"
   ],
-
   "scripts": {
-    "prepublishOnly": "npm run task:prepublish",
+    "prepublishOnly": "npm run build",
     "build": "npm run build:node && npm run build:docs",
-
     "build:node": "npm run build:cjs",
-    "build:web": "node webpack.build.js",
-
+    "build:web": "node webpack-build.mjs",
     "build:cjs": "tsc -p tsconfig-cjs.json",
     "build:esm": "tsc -p tsconfig-esm.json",
-
-    "docs": "npm run build:web && node webpack.docs-serve.js",
-    "build:docs": "npm run build:web && node webpack.docs-build.js",
-
-    "task:prepublish": "node ./task.prepublish.mjs",
-
-    "tst": "node ./test/local.js",
-    "test": "mocha ./test/index.js"
+    "docs": "npm run build:web && node webpack-docs-serve.mjs",
+    "build:docs": "npm run build:web && node webpack-docs-build.mjs",
+    "tst": "mocha",
+    "test": "mocha test/mocha-*.mjs",
+    "test:current": "mocha test/local.mjs"
   },
-
   "docs": {
     "type": {
       "runtype": "module",
@@ -62,7 +51,6 @@
       ]
     }
   },
-
   "repository": {
     "type": "git",
     "url": "git+https://github.com/khensolomon/ttfmeta.git"
@@ -77,34 +65,31 @@
   "bugs": {
     "url": "https://github.com/khensolomon/ttfmeta/discussions"
   },
-
-   "engines": {
+  "engines": {
     "node": ">=16.0 <19"
   },
   "author": "Khen Solomon Lethil",
   "license": "MIT",
   "homepage": "https://khensolomon.github.io/ttfmeta/",
   "devDependencies": {
-    "@babel/core": "^7.20.7",
+    "@babel/core": "^7.20.12",
     "@babel/preset-env": "^7.20.2",
-    "babel-loader": "^9.1.0",
+    "babel-loader": "^9.1.2",
     "css-loader": "^6.7.3",
     "file-loader": "^6.2.0",
     "mini-css-extract-plugin": "^2.7.2",
     "mocha": "^10.2.0",
-    "sass": "^1.57.1",
+    "sass": "^1.58.0",
     "sass-loader": "^13.2.0",
-    "typescript": "^4.9.4",
+    "typescript": "^4.9.5",
     "url-loader": "^4.1.1",
-
-    "pinia": "^2.0.28",
-    "vue": "^3.2.45",
+    "pinia": "^2.0.30",
+    "vue": "^3.2.47",
     "vue-loader": "^17.0.1",
     "vue-resource": "^1.5.3",
     "vue-router": "^4.1.6",
     "vue-template-compiler": "^2.7.14",
     "vue-template-loader": "^1.1.0",
-
     "vuex": "^4.1.0",
     "webpack": "^5.75.0",
     "webpack-dev-server": "^4.11.1",
