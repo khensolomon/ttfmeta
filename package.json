@@ -41,16 +41,6 @@
     "test": "mocha test/mocha-*.mjs",
     "test:current": "mocha test/local.mjs"
   },
-  "docs": {
-    "type": {
-      "runtype": "module",
-      "help": [
-        "[type] need to disabled when publishing, nor never need if nothing to import from module",
-        "but required in development",
-        "NOTE: publish to npm before git commit"
-      ]
-    }
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/khensolomon/ttfmeta.git"
