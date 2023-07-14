@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -15,20 +16,21 @@
   <link rel="manifest" href="app.webmanifest">
 
   <!-- <script src="https://cdn.jsdelivr.net/npm/vue"></script> -->
-  <script src="https://cdn.jsdelivr.net/npm/vue@3.2.45"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vue@3.3.4"></script>
   <!-- <script src="https://cdn.jsdelivr.net/npm/vue@2.7.14"></script> -->
 
   <!-- <script src="https://cdn.jsdelivr.net/npm/vue-router"></script> -->
   <!-- <script src="https://cdn.jsdelivr.net/npm/vue-resource@1.5.3/dist/vue-resource.min.js"></script> -->
 
   <!-- <script src="https://cdn.jsdelivr.net/npm/vue-router"></script> -->
-  <script src="https://cdn.jsdelivr.net/npm/vue-router@4.1.6/dist/vue-router.global.prod.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vue-router@4.2.4/dist/vue-router.global.prod.js"></script>
   <!-- <script src="https://unpkg.com/vue-router@4.1.6/dist/vue-router.global.js"></script> -->
 
   <!-- <script src="https://unpkg.com/ttfmeta@latest/min.js"></script> -->
   <script src="https://cdn.jsdelivr.net/npm/ttfmeta@latest/min.js"></script>
   <!-- <script src="min.js"></script> -->
 </head>
+
 <body>
   <div id="app">
     <div class="bar">
@@ -60,7 +62,8 @@
           <div>
             <ul v-if="dataStore.metas.length">
               <li v-for="file in dataStore.metas" v-bind:key="file">
-                <h2><span type="button" @click="dataStore.remove(dataStore.metas.indexOf(file))" title="Remove file" class="icon-cancel"></span>
+                <h2><span type="button" @click="dataStore.remove(dataStore.metas.indexOf(file))" title="Remove file"
+                    class="icon-cancel"></span>
                   {{file.name}}</h2>
                 <p v-if="file.msg" v-html="file.msg"></p>
                 <!-- <p v-if-else v-html="formatBytes(file.size)"></p> -->
@@ -100,4 +103,5 @@
   <script src="script.js"></script>
   <link rel="stylesheet" href="style.css">
 </body>
+
 </html>
